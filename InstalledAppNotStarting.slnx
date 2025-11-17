@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Folder Name="/Solution Items/" />
+  <Project Path="InstalledAppNotStarting/InstalledAppNotStarting.csproj">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="Setup/Setup.vdproj" Type="Installer">
+    <Build />
+  </Project>
+</Solution>
